@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/CheckAuto_Presentacion.html" }
+  ]
+}
